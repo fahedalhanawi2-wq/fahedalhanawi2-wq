@@ -1,11 +1,13 @@
 # Fahed Alhanawi
 
-I design and build websites in Arabic and English for businesses in Baghdad. I am in Grade 12 at Cadmus International School, and I use code to work through questions in economics.
+I design and build websites in Arabic and English for businesses in Baghdad. I am a student, and I use code to work through questions in economics.
+
+Site: https://fahedalhanawi2-wq.github.io/
 
 ## Work
 
-- **[Mohammed Al-Khfaje Dental Center](https://mkdentalclinic.net)**, Mansour, Baghdad. My first client site, in Arabic and English.
-- **Young Heritage Ambassador, [ArTourBagh](https://site.unibo.it/artourbagh/en/activities/output-2)**, the University of Bologna's project on archaeology and cultural tourism in Baghdad. I designed and led a statistical survey of students for the project.
+- **Website for a dental clinic in Baghdad.** My first client site, in Arabic and English.
+- **Young Heritage Ambassador, [ArTourBagh](https://site.unibo.it/artourbagh/en)**, the University of Bologna's project on archaeology and cultural tourism in Baghdad. I designed and led a statistical survey of students for the project.
 
 ## Projects
 
