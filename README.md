@@ -15,6 +15,7 @@ I design and build websites in Arabic and English for businesses in Baghdad. I a
 | [iraq-oil-fund-simulator](https://github.com/fahedalhanawi2-wq/iraq-oil-fund-simulator) | What if Iraq had saved part of its oil revenue since 2005? An interactive counterfactual on OPEC and Central Bank of Iraq data. | [Open it](https://fahedalhanawi2-wq.github.io/iraq-oil-fund-simulator/) |
 | [transfer-price-index](https://github.com/fahedalhanawi2-wq/transfer-price-index) | A price index of football transfer fees from 16,886 paid transfers, 1992/93 to 2022/23, built with a hedonic regression. | |
 | [iraq-investment-challenge](https://github.com/fahedalhanawi2-wq/iraq-investment-challenge) | Scoring engine and bilingual leaderboard for an inter-school investing competition I have proposed. | [Sample board](https://fahedalhanawi2-wq.github.io/iraq-investment-challenge/) |
+| [baghdad-heritage-map](https://github.com/fahedalhanawi2-wq/baghdad-heritage-map) | Twelve historic sites in Baghdad on one map, in English and Arabic, with dates, sources and a walk through old Rusafa. | [Open it](https://fahedalhanawi2-wq.github.io/baghdad-heritage-map/) |
 | [Baghdad-Data-Pipeline](https://github.com/fahedalhanawi2-wq/Baghdad-Data-Pipeline) | Hourly Baghdad weather, collected by GitHub Actions since March 2026. | |
 | [Global-Macro-Tracker](https://github.com/fahedalhanawi2-wq/Global-Macro-Tracker) | The S&P 500, crude oil and gold on one scale, in Python. | |
 
